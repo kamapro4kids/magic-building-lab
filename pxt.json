@@ -1,0 +1,9 @@
+{
+  "name": "magic-building-lab",
+  "version": "0.0.1",
+  "description": "建築魔法の実験室・試作3課題",
+  "dependencies": { "core": "*", "builder": "*" },
+  "files": ["practice.md", "pillars.md", "floor.md"],
+  "supportedTargets": ["minecraft"],
+  "preferredEditor": "blocksprj"
+}
