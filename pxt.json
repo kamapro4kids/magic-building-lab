@@ -1,9 +1,26 @@
 {
   "name": "magic-building-lab",
-  "version": "0.0.1",
-  "description": "建築魔法の実験室・試作3課題",
-  "dependencies": { "core": "*", "builder": "*" },
-  "files": ["practice.md", "pillars.md", "floor.md"],
-  "supportedTargets": ["minecraft"],
+  "version": "0.0.2",
+  "description": "建築魔法の実験室・試作11課題",
+  "dependencies": {
+    "core": "*",
+    "builder": "*"
+  },
+  "files": [
+    "practice.md",
+    "pillars.md",
+    "floor.md",
+    "beams.md",
+    "walls.md",
+    "upstairs.md",
+    "stairs.md",
+    "wide.md",
+    "room.md",
+    "ridge.md",
+    "roof.md"
+  ],
+  "supportedTargets": [
+    "minecraft"
+  ],
   "preferredEditor": "blocksprj"
 }
